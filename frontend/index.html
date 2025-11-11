@@ -1,0 +1,35 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Realistic Snake</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Realistic Snake</h1>
+      <div id="auth">
+        <input id="username" placeholder="username" />
+        <input id="password" placeholder="password" type="password" />
+        <button id="loginBtn">Login</button>
+        <button id="registerBtn">Register</button>
+        <button id="logoutBtn" style="display:none;">Logout</button>
+      </div>
+    </header>
+
+    <main>
+      <canvas id="gameCanvas" width="800" height="600"></canvas>
+      <div id="hud">
+        <div id="score">Score: 0</div>
+        <button id="startBtn">Start Game</button>
+      </div>
+
+      <section id="leaderboard"></section>
+    </main>
+  </div>
+
+  <script src="/script.js"></script>
+</body>
+</html>
